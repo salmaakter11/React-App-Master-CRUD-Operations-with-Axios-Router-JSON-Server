@@ -1,0 +1,53 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Rahim Uddinnnn",
+      "username": "rahim01",
+      "phone": "01711111111",
+      "website": "rahim.com"
+    },
+    {
+      "id": "2",
+      "name": "Karim Hasann",
+      "username": "karim02",
+      "phone": "01822222222",
+      "website": "karim.net"
+    },
+    {
+      "id": "3",
+      "name": "Ayesha Akter",
+      "username": "ayesha03",
+      "phone": "01933333333",
+      "website": "ayesha.org"
+    },
+    {
+      "id": "4",
+      "name": "Salma Akter",
+      "username": "salma04",
+      "phone": "01644444444",
+      "website": "salma.dev"
+    },
+    {
+      "name": "toumal",
+      "phone": "98754",
+      "id": "EUbUXf_6dIw"
+    },
+    {
+      "name": "mahinn",
+      "phone": "775765",
+      "id": "CKaHH_Emsog"
+    },
+    {
+      "name": "aliii",
+      "phone": "8766",
+      "id": "D3Z4MrZ7U8o"
+    },
+    {
+      "name": "muktaa",
+      "phone": "6664444444444",
+      "id": "oPu-718tv18"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
