@@ -6,9 +6,7 @@ import { toast } from 'react-toastify'
 function Create() {
     const [values, setValues] = useState({
         name: '',
-        phone: '',
-        email: '',
-        website: ''
+        phone: ''
     })
 
     const [loading, setLoading] = useState(false)
@@ -35,12 +33,12 @@ function Create() {
 
         axios.post('http://localhost:3000/users', values)
             .then(() => {
-                toast.success("User created successfully ")
+                toast.success("User created successfully ✅")
                navigate(`/?page=${currentPage}`)
             })
             .catch((err) => {
                 console.log(err)
-                toast.error("Failed to create user ")
+                toast.error("Failed to create user ❌")
             })
             .finally(() => {
                 setLoading(false)
